@@ -1,0 +1,5 @@
+const numbers=[1,2,3,4,5];
+const square=numbers.map(function(num){
+    return num*num;
+});
+console.log(square);
